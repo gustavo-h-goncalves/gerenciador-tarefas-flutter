@@ -49,30 +49,11 @@ O aplicativo possui uma interface com tema escuro, navegação lateral e opçõe
 
 ## Como executar o projeto
 
-1. Instale o Flutter e configure o ambiente de desenvolvimento.
-2. Clone este repositório:
+Para executar o aplicativo, é necessário ter o Flutter instalado e configurado, além dos arquivos de configuração e dependências do projeto.
 
-   ```bash
-   git clone URL_DO_REPOSITORIO
-   ```
+O código-fonte está disponível neste repositório para consulta:
 
-3. Entre na pasta do projeto:
-
-   ```bash
-   cd gerenciador_tarefas
-   ```
-
-4. Instale as dependências:
-
-   ```bash
-   flutter pub get
-   ```
-
-5. Execute o aplicativo:
-
-   ```bash
-   flutter run
-   ```
+https://github.com/gustavo-h-goncalves/gerenciador-tarefas-flutter
 
 ---
 

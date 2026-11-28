@@ -47,14 +47,4 @@ O aplicativo possui uma interface com tema escuro, navegação lateral e opçõe
 - Edição e exclusão de tarefas.
 - Filtros para visualizar tarefas por situação.
 
-## Como executar o projeto
-
-Para executar o aplicativo, é necessário ter o Flutter instalado e configurado, além dos arquivos de configuração e dependências do projeto.
-
-O código-fonte está disponível neste repositório para consulta:
-
-https://github.com/gustavo-h-goncalves/gerenciador-tarefas-flutter
-
----
-
 Projeto acadêmico desenvolvido como atividade prática de desenvolvimento mobile utilizando Flutter e Dart.
